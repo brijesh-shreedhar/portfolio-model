@@ -1,0 +1,21 @@
+# Virtual environment — never push this
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Mac system files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Data outputs (optional — remove if you want Excel on GitHub)
+data/*.xlsx
+
+# Environment variables
+.env
